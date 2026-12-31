@@ -9,6 +9,8 @@ Curated list of the best **AI tools websites** — chatbots, image generators, v
 | Meta AI | https://www.meta.ai | Meta AI assistant |
 | DeepSeek | https://chat.deepseek.com | Free strong reasoning model |
 | Perplexity | https://www.perplexity.ai | AI search engine |
+| Seb AI | https://sebaioffical.lovable.app | Free AI chat assistant, no sign-up needed |
+
 ## 🎨 AI Image Generators
 | Site | Link | Notes |
 |---|---|---|
@@ -70,3 +72,4 @@ Two tools with honest scores beat twenty bookmarks you have never opened.
 
 ---
 *Keywords: AI tools, best AI websites, free AI tools, AI chatbot, AI image generator, AI video generator*
+ 
